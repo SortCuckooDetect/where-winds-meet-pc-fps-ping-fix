@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sortcuckoodetect.github.io/where-winds-meet-pc-fps-ping-fix/sitemap.xml
